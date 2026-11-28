@@ -665,7 +665,7 @@
          Copilot Chat is at m365copilot.com; a work or school account shows a shield (enterprise data protection); in the message box,
          + then "Upload images and files" takes PNG and JPG. The university's own AI page could not be opened: check it and the unit's rules. -->
     <div class="block" data-label="Learn it with Copilot">
-      <p class="read">You have Microsoft Copilot through the university. It is an AI chat, and it can be a patient teacher. It can explain an idea that you like, show you a small version of it in HTML and CSS, and make the code simpler until you understand every line. It never sighs when you ask again.</p>
+      <p class="read">You have Microsoft Copilot through the university. It is an AI chat, and it can be a patient teacher. It can explain an idea that you like, show you a small version of it in HTML and CSS, and make the code simpler until you understand every line.</p>
       <!-- How to log in, with the student email address (her note of 28 November, 08:49). The same as step 4 below. -->
       <p class="read"><b>To log in,</b> go to <a href="https://m365copilot.com">m365copilot.com</a> and sign in with your student email address, the one that ends in <code>@study.beds.ac.uk</code>, and your usual university password.</p>
       <!-- The first rule, in a red frame at the top (her note of 27 November, 22:25): beginners should never ask AI to do the task for them;
@@ -797,7 +797,6 @@ Then ask me three short questions to check that I understand it. Ask one questio
               <p class="prompt-head"><b>More practice with Copilot.</b> Copy this prompt into Copilot. The prompt tells Copilot what you have learned so far, so it can write new HTML at your level. Then it asks you the same kind of question. When you finish, type: <i>Another one, please.</i></p>
               <pre class="code prompt" id="look2-try-1">Be my web design teacher. I am a foundation year student and a beginner in coding. So far I know only this:
 HTML: the page skeleton (html, head, title, body), headings h1 and h2, paragraphs, lists (ul, ol, li), links (a with href), images (img with src and alt), figure and figcaption, comments, and the page parts header, main, section and footer.
-CSS: rules with a selector, a property and a value, color and background-color with hex codes, font-family, margin, padding, border, border-radius and classes.
 Write a new short piece of HTML at my level, 4 to 6 lines. Use only the HTML from my list. No CSS and no JavaScript.
 Then choose one line. Give me three short explanations of that line, labelled A, B and C. Only one of them is right. Do not tell me which one. Wait for my answer, then tell me if I am right, and why the other two explanations are wrong.</pre>
               <p class="btnrow"><button type="button" class="btn small" data-copy-text="look2-try-1">Copy the prompt</button></p>
@@ -825,11 +824,11 @@ Then choose one line. Give me three short explanations of that line, labelled A,
                 <p>1 heading, 2 unordered, 3 item, 4 link, 5 where, 6 text, 7 indentation, 8 closes.</p>
                 <p>The extra word is <b>ordered</b>: an ordered list starts with <code>&lt;ol&gt;</code>, and the browser shows numbers.</p>
               </details>
-              <p class="prompt-head"><b>More practice with Copilot.</b> Copy this prompt into Copilot. The prompt tells Copilot what you have learned so far, so it can write new HTML at your level. Then it makes a gap-fill like this one. When you finish, type: <i>Another one, please.</i></p>
+              <p class="prompt-head"><b>More practice with Copilot.</b> Copy this prompt into Copilot. The prompt tells Copilot what you have learned so far, so it can write new HTML or CSS at your level. Then it makes a gap-fill like this one. When you finish, type: <i>Another one, please.</i></p>
               <pre class="code prompt" id="look2-try-2">Be my web design teacher. I am a foundation year student and a beginner in coding. So far I know only this:
 HTML: the page skeleton (html, head, title, body), headings h1 and h2, paragraphs, lists (ul, ol, li), links (a with href), images (img with src and alt), figure and figcaption, comments, and the page parts header, main, section and footer.
 CSS: rules with a selector, a property and a value, color and background-color with hex codes, font-family, margin, padding, border, border-radius and classes.
-Write a new short piece of HTML at my level, 4 to 6 lines. Use only the HTML from my list. No CSS and no JavaScript.
+Write a new short piece of code at my level, 4 to 6 lines, either HTML or CSS. Use only the HTML and CSS from my list. No JavaScript.
 Then explain it line by line, one short sentence for each line, but leave out one important word in each sentence and write ____ instead. Under the sentences, list the missing words in a mixed-up order. Wait for my answers, then check them.</pre>
               <p class="btnrow"><button type="button" class="btn small" data-copy-text="look2-try-2">Copy the prompt</button></p>
             </details>
@@ -858,7 +857,7 @@ Then explain it line by line, one short sentence for each line, but leave out on
               <pre class="code prompt" id="look2-try-3">Be my web design teacher. I am a foundation year student and a beginner in coding. So far I know only this:
 HTML: the page skeleton (html, head, title, body), headings h1 and h2, paragraphs, lists (ul, ol, li), links (a with href), images (img with src and alt), figure and figcaption, comments, and the page parts header, main, section and footer.
 CSS: rules with a selector, a property and a value, color and background-color with hex codes, font-family, margin, padding, border, border-radius and classes.
-Give me a new short example of HTML at my level, 4 to 6 lines, and I will explain the code line by line, in my own words. Use only the HTML from my list. No CSS and no JavaScript. Do not explain the code yourself.
+Give me a new short example of code at my level, 4 to 6 lines, either HTML or CSS, and I will explain the code line by line, in my own words. Use only the HTML and CSS from my list. No JavaScript. Do not explain the code yourself.
 When I send my explanation, check it. For each line, tell me if it is right. If it is not, explain my mistake in simple English. Do not rewrite the code.</pre>
               <p class="btnrow"><button type="button" class="btn small" data-copy-text="look2-try-3">Copy the prompt</button></p>
             </details>
@@ -1201,7 +1200,7 @@ Robin Vale<span class="pen-note">The words that people see.</span>
           <div><p class="label bad">Wrong</p><pre class="code"><code>&lt;li&gt;HTML&lt;/li&gt;
 &lt;li&gt;CSS&lt;/li&gt;</code></pre><span class="no-tag">No &lt;ul&gt; and no &lt;/ul&gt;</span></div>
         </div>
-        <p>Without the list tags, the browser still shows the words, but with no bullet points or numbers. The goal “Every &lt;li&gt; is inside a &lt;ul&gt; or an &lt;ol&gt;” also stays at Not yet. When your list works, try it: delete the <code>&lt;ul&gt;</code> and <code>&lt;/ul&gt;</code> lines and watch the bullet points disappear. Then put them back.</p>
+        <p>Without the list tags, the browser still shows the words, but with no bullet points or numbers. When your list works, try it: delete the <code>&lt;ul&gt;</code> and <code>&lt;/ul&gt;</code> lines and watch the bullet points disappear. Then put them back.</p>
       </div>
       <div class="callout tip read"><b>Why are the &lt;li&gt; lines moved to the right?</b>
         <p>This is called <b>indentation</b>. Each <code>&lt;li&gt;</code> line starts with two spaces, so that you can see at once that it is inside the list. <code>&lt;ul&gt;</code> and <code>&lt;/ul&gt;</code> start at the left edge, one above the other: they are the bread. The <code>&lt;li&gt;</code> lines are moved in: they are the filling.</p>
@@ -1297,9 +1296,93 @@ My GitHub profile<span class="pen-note">The words that people click.</span>
           <li><b>Career Powered Recruitment Agency</b> (a card further down the page). The University's own recruitment agency for its students and graduates. It helps you find jobs, internships, placements and volunteering, and helps you with your applications.</li>
         </ul>
         <!-- Why the extras matter: a friendly note on the British system (her note of 28 November, 09:59). -->
-        <p><b class="in-aqua">Why the extras matter.</b> Here is one strength of the British system. You can pass your units with 40% and do only the minimum, and many people do. Employers know this. So when they see a portfolio, a project on GitHub, good use of AI, teamwork, a part-time job or volunteering, they know that it was you who chose to do it. Nobody made you.</p>
-        <p>The University gives you many chances, and many people who help you, give you advice and feedback, and guide you. But you have to decide to use them. Often there is no grade for it, and no reward this week. The rewards come later, but they are real, and they last.</p>
-        <p>When you apply for an internship or a job, employers will see that you were proactive and really interested in tech, because you did all this in your free time. The University is here to support you. The first step is yours.</p>
+        <p><b class="in-aqua">Why the extras matter.</b> Here is one strength of the British higher education system: you have the power to really stand out from the many people who choose to do just the minimum. You can pass your units with 40%, get your certificate and even graduate without doing anything extra. Employers know this, so they notice the extras: a portfolio, an extra project on GitHub, good use of AI, teamwork, a part-time job or volunteering. They know that nobody made you do any of this. It was your own choice, and that tells them a lot about you.</p>
+        <p>The University gives you many chances, and many teams, staff members and specialists who can help you, give you advice, give you feedback and guide you. All of this is here for you, ready when you are. It is you who have to decide to use it.</p>
+        <p>For many students, this is a little tricky, especially if they lead busy lives, because often there is no grade for it, and no reward this week. The rewards come later, but they are real, and they last.</p>
+        <p>When you apply for an internship or a job, employers will see that you were <b class="in-aqua">proactive</b> and really interested in tech, because you did all this in your free time. The University is here to support you. The first step is yours.</p>
+        <!-- A friendly finish: plan your extras with Copilot, and what employers see (her note of 28 November, 21:53). -->
+        <p><b class="in-aqua">Plan it with Copilot.</b> Remember that you also have AI. Copilot, with your university account, can help you plan your extras. Tell it how much time you really have, for example two Saturdays a month (the other two are for sleep), and what you would like to work on. It can help you choose what to do first, and break it into small steps. Here are three prompts to start with. Copy one, change the words in square brackets, and send it.</p>
+        <p class="prompt-head"><b>Prompt 1: Where am I now?</b> Use it to see what you already have, and what is missing.</p>
+        <pre class="code prompt" id="extras-prompt-1">Be my careers coach. I am a foundation year student of [computer science / cyber security / electronic engineering] at a university in the UK.
+So far I have done this: [for example: a simple web page in HTML and CSS, a GitHub account, a part-time job in a shop].
+Ask me five short questions about my studies, my skills and what I enjoy. Ask one question at a time, and wait for my answer.
+Then tell me three things that I already do well, and three things that I could add to make my CV stronger. Use simple English.</pre>
+        <p class="btnrow"><button type="button" class="btn small" data-copy-text="extras-prompt-1">Copy prompt 1</button></p>
+        <p class="prompt-head"><b>Prompt 2: Ideas to stand out.</b> Use it when you do not know where to start.</p>
+        <pre class="code prompt" id="extras-prompt-2">I am a foundation year student of [computer science / cyber security / electronic engineering], and one day I would like to work in [for example: web development / cyber security / electronics].
+Give me ten ideas for extras that would help me stand out to employers, for example projects, events, volunteering or online courses.
+They must be free or very cheap, and possible for a beginner.
+For each idea, tell me in one sentence what it shows an employer.</pre>
+        <p class="btnrow"><button type="button" class="btn small" data-copy-text="extras-prompt-2">Copy prompt 2</button></p>
+        <p class="prompt-head"><b>Prompt 3: Make a plan.</b> Use it when you know what you want to work on.</p>
+        <pre class="code prompt" id="extras-prompt-3">Help me plan my career extras for the next [3 months].
+I have [two Saturdays a month], about [3 hours] each time.
+I would like to work on [for example: my portfolio and my LinkedIn profile].
+Break this into small steps, one for each Saturday, and give me a way to check that each step is done.
+Keep it realistic: I also study, and I [work part-time / have a family].</pre>
+        <p class="btnrow"><button type="button" class="btn small" data-copy-text="extras-prompt-3">Copy prompt 3</button></p>
+        <p>Check every link, course or event that Copilot suggests, because it can be wrong or out of date. Keep private details, such as your address or phone number, out of the chat. And for advice about your own situation, book an appointment with the Careers service.</p>
+        <p><b class="in-aqua">It takes maturity, and employers know it.</b> Employers know that it is not easy to do extras when you are busy, or when you do not feel ready yet. So when they see that you did them anyway, they see maturity and a lot of skills, for example time management, self-motivation, resilience (you keep going when things get hard) and the courage to try something new. These are exactly the skills that they look for. Start small: two Saturdays a month, three hours each, is a very good beginning.</p>
+        <!-- The 15-minute trap: one hour a month is a start (her note of 28 November, 22:06). -->
+        <p><b class="in-aqua">No free Saturdays? Watch out for the 15-minute trap.</b> If two Saturdays are too much, could you find one hour a month? Before you answer, has this ever happened to you? You have 15 minutes free, and you think: “I have only got 15 minutes. I cannot do anything useful.” So you pick up your phone, start scrolling, and the 15 minutes are gone. So are the next 40. It happens to all of us. Now do the maths:</p>
+        <ul>
+          <li>15 minutes, 4 times a month = <b>1 hour a month</b></li>
+          <li>15 minutes, twice a week = about <b>2 hours a month</b></li>
+          <li>15 minutes, twice a week, for a whole year = <b>26 hours</b>: more than three full working days</li>
+        </ul>
+        <p>Where can you find these minutes? On the bus when you are travelling alone, in the queue for coffee, while you are waiting for someone, or while the pasta cooks. And 15 minutes is enough for real things, even on your phone. For example:</p>
+        <ul>
+          <li>Follow a company that you would like to work for on LinkedIn.</li>
+          <li>Read one job advert and write down three skills that it asks for.</li>
+          <li>Watch one short tutorial, and note one thing that you learned.</li>
+          <li>Write one sentence for the “About me” part of your portfolio.</li>
+          <li>Look for one employer event in Beds Career Builder.</li>
+        </ul>
+        <p class="prompt-head"><b>Prompt 4: My 15 minutes.</b> Use it when it feels like there is no time.</p>
+        <pre class="code prompt" id="extras-prompt-4">I am a foundation year student of [computer science / cyber security / electronic engineering], and I am very busy. I often have short breaks of about [15 minutes], [twice a week], and I usually spend them scrolling on my phone. I want to use some of them for my career instead.
+Give me ten small tasks that I can finish in 15 minutes on my phone, for example on the bus or in a queue. They should help with my portfolio, my LinkedIn profile, my skills or finding events.
+Then help me choose two tasks for this week, and tell me how I will know that each one is done.</pre>
+        <p class="btnrow"><button type="button" class="btn small" data-copy-text="extras-prompt-4">Copy prompt 4</button></p>
+        <p><b class="in-aqua">It is the consistency that matters.</b> When you do a little, often, you build a habit of working on something regularly, and that habit will help you in every job that you ever have. The time is small, but the results compound: each small step makes the next one easier, so the results grow on top of each other. At the start, it will feel like almost nothing. But look at what 15 minutes, twice a week, could give you:</p>
+        <ul>
+          <li><b>After one month</b> (2 hours), you could have one of these:
+            <ul>
+              <li>a LinkedIn profile with a photo, a headline and a short “About” section</li>
+              <li>a GitHub account with a profile picture and a short bio</li>
+              <li>notes on five job adverts and the skills that they ask for</li>
+              <li>ten companies that you follow, and one employer event in your calendar</li>
+            </ul>
+          </li>
+          <li><b>After six months</b> (13 hours), you could also have one or two of these:
+            <ul>
+              <li>an “About me” page for your portfolio</li>
+              <li>a short free online course finished, for example on HTML and CSS or on Python</li>
+              <li>a small project on GitHub, with a clear README</li>
+              <li>a CV with your projects on it, checked by the Careers service</li>
+            </ul>
+          </li>
+          <li><b>After one year</b> (26 hours), you could also have one or two of these:
+            <ul>
+              <li>your portfolio website online, with two or three projects</li>
+              <li>a hackathon or a coding challenge that you took part in</li>
+              <li>three employer events attended, and a few new contacts on LinkedIn</li>
+              <li>an application for a summer internship, a placement or a part-time job in tech</li>
+            </ul>
+          </li>
+        </ul>
+        <p>Or you can wait for the perfect time. The trouble is that the perfect time almost never comes: there is always an essay, a shift at work or a cousin's wedding. Small steps, done often, take you further than a big plan that never starts.</p>
+        <!-- Too busy in term time: a sprint in the break (her note of 28 November, 22:13). -->
+        <p><b class="in-aqua">Too busy in term time? Plan a sprint for the break.</b> Some of you are very, very busy: work, children, family, a long commute, or a lot of work for your other units. If you really have no time during term, that is okay. Come back to this page in the break. After New Year, for example, your classes do not start straight away, so you have at least a week. Choose two or three days, and spend five or six hours a day on one thing that moves your career forward. Then do the same around Easter, and again in the summer.</p>
+        <p>In tech teams, a short, focused time with one clear goal is called a <b>sprint</b>. Three sprints a year, three days each, five hours a day, add up to 45 hours. That is enough to build a whole portfolio website.</p>
+        <p class="prompt-head"><b>Prompt 5: Plan my sprint.</b> Use it a week or two before a break.</p>
+        <pre class="code prompt" id="extras-prompt-5">Help me plan a career sprint. I am a foundation year student of [computer science / cyber security / electronic engineering].
+I have [2 / 3 / 4] days in [the January break / the Easter break / the summer], about [5 / 6] hours a day.
+I want to spend them on one project: [for example: my portfolio website / my LinkedIn profile and CV / a small project for GitHub].
+Give me one clear goal for the sprint, and tell me what I need to prepare before the first day.
+Then make a plan for each day, with short breaks, and tell me what I should have finished by the end of each day, so that I can check it.
+At the end, tell me how to show what I did, for example on GitHub, on LinkedIn or in my CV.</pre>
+        <p class="btnrow"><button type="button" class="btn small" data-copy-text="extras-prompt-5">Copy prompt 5</button></p>
+        <p>Fifteen minutes twice a week, or three sprints a year: choose what fits your life, and start.</p>
       </details>
       <div class="pg full" data-pg="html-links" data-tabs="html">
 <textarea class="pg-src" data-lang="html" hidden>
