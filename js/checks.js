@@ -62,7 +62,7 @@ const CHECKS = {
       f: c => { const all = $$('a', c.doc); return all.length >= 2 && all.every(a => text(a).length > 2 && !/click here|^here$|^https?:|^www\./i.test(text(a))); } }
   ],
   'html-image': [
-    { t: 'An <img> that shows one of the three files',
+    { t: 'An <img> that shows one of the picture files',
       f: c => $$('img', c.doc).some(i => !!ASSETS[i.getAttribute('src')]) },
     { t: 'The alt text has three words or more',
       f: c => $$('img', c.doc).some(i => words(i.getAttribute('alt')) >= 3) },

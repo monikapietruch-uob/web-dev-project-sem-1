@@ -72,6 +72,7 @@ a.strip-end:hover{color:var(--ink)}
 .callout.rule .rule-end{margin:14px 0 0;font-weight:600}   /* the friendly last words after the two lists */
 .callout .steps-head{margin:14px 0 4px}   /* a short heading just above a numbered list in a callout (the VS Code tip, Mission 03) */
 .in-red{color:var(--mark)}   /* a few words in red pen inside normal text (Use Copilot fairly: ask every lecturer) */
+.in-aqua{color:var(--track)}   /* a few words in the aqua of the track (the friendly heads-up in the first rule) */
 .prompt-head{margin:16px 0 6px}   /* the name of a prompt, before its code box (Learn it with Copilot: the steps and the three activities) */
 pre.code{background:var(--code-bg);color:var(--code-ink);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;font-size:16px;line-height:1.5;margin:0 0 1em;tab-size:2}
 pre.code code{background:none;padding:0;font-size:inherit;color:inherit}

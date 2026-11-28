@@ -170,6 +170,57 @@ const ASSETS = {};
     '<path d="M398 152 L452 152 Q458 130 432 124 L406 124 Q398 124 396 134 Z" fill="#1857c9"/>' +
     '<path d="M408 124 Q422 104 440 124" stroke="#14213d" stroke-width="6" fill="none"/>' +
     '<path d="M416 98 q-6 -8 0 -16 q6 -8 0 -16 M432 98 q-6 -8 0 -16 q6 -8 0 -16 M448 100 q-6 -8 0 -16 q6 -8 0 -16" stroke="#8b93a8" stroke-width="3" fill="none" stroke-linecap="round"/>');
+  // Two more funny places, for the Images practice (her note of 28 November, 13:14): bath.jpg takes the place of the bus, and beach.jpg is a fourth.
+  // bath.jpg: an empty bath with cushions and a laptop, the door shut and bolted, a sign STUDYING, and a rubber duck to explain the code to.
+  ASSETS['images/bath.jpg'] = uri(
+    '<rect width="480" height="300" fill="#dfe7f2"/>' +
+    '<path d="M0 60 h480 M0 90 h480 M0 120 h480 M0 150 h480 M0 180 h480 M0 210 h480 M0 240 h480 M150 40 v210 M180 40 v210 M210 40 v210 M240 40 v210 M270 40 v210 M300 40 v210 M330 40 v210 M360 40 v210 M390 40 v210 M420 40 v210 M450 40 v210" stroke="#c9ccd6" stroke-width="1.5"/>' +
+    '<rect y="250" width="480" height="50" fill="#9aa3b5"/>' +
+    '<rect x="20" y="40" width="112" height="210" fill="#b98b5e" stroke="#8a6a3a" stroke-width="4"/>' +
+    '<rect x="34" y="112" width="84" height="56" fill="none" stroke="#8a6a3a" stroke-width="3"/><rect x="34" y="180" width="84" height="56" fill="none" stroke="#8a6a3a" stroke-width="3"/>' +
+    '<rect x="38" y="58" width="76" height="30" rx="3" fill="#f4f5f9" stroke="#c8102e" stroke-width="2"/>' +
+    '<text x="45" y="78" font-family="sans-serif" font-size="12" font-weight="800" fill="#c8102e">STUDYING</text>' +
+    '<rect x="100" y="140" width="40" height="9" rx="2" fill="#4a5672"/><rect x="108" y="133" width="8" height="23" rx="2" fill="#4a5672"/>' +
+    '<circle cx="116" cy="176" r="6" fill="#ffb020"/>' +
+    '<path d="M436 96 v34 h-22" stroke="#8b93a8" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="436" cy="92" r="7" fill="#8b93a8"/>' +
+    '<rect x="180" y="124" width="88" height="48" rx="20" fill="#a1286e" transform="rotate(-8 224 148)"/>' +
+    '<rect x="248" y="130" width="84" height="44" rx="18" fill="#ffb020" transform="rotate(6 290 152)"/>' +
+    '<rect x="318" y="100" width="92" height="64" rx="4" fill="#14213d"/>' +
+    '<rect x="324" y="106" width="80" height="50" fill="#5aa9ff"/>' +
+    '<text x="330" y="126" font-family="sans-serif" font-size="10" font-weight="700" fill="#14213d">index.html</text>' +
+    '<text x="330" y="142" font-family="monospace" font-size="9" fill="#14213d">&lt;h1&gt;...</text>' +
+    '<rect x="170" y="168" width="292" height="80" rx="28" fill="#f4f5f9" stroke="#8b93a8" stroke-width="3"/>' +
+    '<rect x="162" y="160" width="308" height="15" rx="7" fill="#ffffff" stroke="#8b93a8" stroke-width="3"/>' +
+    '<rect x="192" y="246" width="18" height="14" rx="3" fill="#c9ccd6"/><rect x="420" y="246" width="18" height="14" rx="3" fill="#c9ccd6"/>' +
+    '<ellipse cx="440" cy="151" rx="15" ry="9" fill="#ffd23f"/><circle cx="449" cy="138" r="8" fill="#ffd23f"/>' +
+    '<path d="M456 137 l9 2 l-9 3 z" fill="#ff8c1a"/><circle cx="451" cy="136" r="1.7" fill="#14213d"/>');
+  // beach.jpg: a stripy windbreak under a grey sky, a laptop with a spreadsheet and sand on its keyboard, a sandcastle and a seagull who is very interested.
+  ASSETS['images/beach.jpg'] = uri(
+    '<rect width="480" height="300" fill="#aeb6c2"/>' +
+    '<ellipse cx="90" cy="34" rx="80" ry="22" fill="#8f98a6"/><ellipse cx="300" cy="26" rx="110" ry="24" fill="#8f98a6"/><ellipse cx="440" cy="44" rx="70" ry="18" fill="#9aa3b0"/>' +
+    '<path d="M40 70 l-6 14 M120 82 l-6 14 M210 66 l-6 14 M300 84 l-6 14 M380 70 l-6 14 M450 90 l-6 14 M160 104 l-6 14 M340 108 l-6 14" stroke="#ffffff" stroke-width="2" opacity=".6" stroke-linecap="round"/>' +
+    '<rect y="122" width="480" height="48" fill="#6f8aa3"/>' +
+    '<path d="M10 138 h50 M100 150 h60 M200 136 h50 M290 152 h70 M400 140 h60" stroke="#dfe7f2" stroke-width="3" stroke-linecap="round"/>' +
+    '<rect y="166" width="480" height="134" fill="#e8d5a3"/>' +
+    '<path d="M60 286 h2 M140 274 h2 M250 292 h2 M330 280 h2 M420 290 h2 M30 230 h2 M460 236 h2" stroke="#c9b27a" stroke-width="4" stroke-linecap="round"/>' +
+    '<rect x="40" y="132" width="20" height="100" fill="#c8102e"/><rect x="60" y="132" width="20" height="100" fill="#f4f5f9"/><rect x="80" y="132" width="20" height="100" fill="#1857c9"/><rect x="100" y="132" width="20" height="100" fill="#ffb020"/>' +
+    '<rect x="120" y="132" width="20" height="100" fill="#c8102e"/><rect x="140" y="132" width="20" height="100" fill="#f4f5f9"/><rect x="160" y="132" width="20" height="100" fill="#1857c9"/><rect x="180" y="132" width="20" height="100" fill="#ffb020"/>' +
+    '<rect x="200" y="132" width="20" height="100" fill="#c8102e"/><rect x="220" y="132" width="20" height="100" fill="#f4f5f9"/><rect x="240" y="132" width="20" height="100" fill="#1857c9"/><rect x="260" y="132" width="20" height="100" fill="#ffb020"/>' +
+    '<path d="M40 118 v130 M120 118 v130 M200 118 v130 M280 118 v130" stroke="#7d6000" stroke-width="6" stroke-linecap="round"/>' +
+    '<rect x="92" y="252" width="44" height="24" fill="#d4bc84"/><rect x="88" y="240" width="14" height="14" fill="#d4bc84"/><rect x="126" y="240" width="14" height="14" fill="#d4bc84"/>' +
+    '<path d="M114 252 v-30" stroke="#14213d" stroke-width="2"/><path d="M114 222 l18 6 l-18 6 z" fill="#c8102e"/>' +
+    '<rect x="170" y="246" width="222" height="40" fill="#00727a" transform="rotate(-2 281 266)"/>' +
+    '<path d="M176 256 h210 M178 274 h210" stroke="#ffffff" stroke-width="4" opacity=".8" transform="rotate(-2 281 266)"/>' +
+    '<path d="M228 252 h112 l8 10 h-128 z" fill="#c9ccd6"/>' +
+    '<rect x="236" y="178" width="96" height="74" rx="4" fill="#14213d"/>' +
+    '<rect x="242" y="184" width="84" height="62" fill="#ffffff"/><rect x="242" y="184" width="84" height="11" fill="#2a7230"/>' +
+    '<path d="M270 195 v51 M298 195 v51 M242 205 h84 M242 215 h84 M242 225 h84 M242 235 h84" stroke="#c9ccd6" stroke-width="1"/>' +
+    '<circle cx="246" cy="257" r="2.5" fill="#c9b27a"/><circle cx="262" cy="259" r="2.5" fill="#c9b27a"/><circle cx="288" cy="256" r="2.5" fill="#c9b27a"/><circle cx="305" cy="259" r="2.5" fill="#c9b27a"/><circle cx="322" cy="257" r="2.5" fill="#c9b27a"/>' +
+    '<path d="M424 240 v18 M440 240 v18" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>' +
+    '<ellipse cx="432" cy="226" rx="24" ry="14" fill="#f4f5f9" stroke="#8b93a8" stroke-width="2"/>' +
+    '<path d="M414 222 q16 -8 30 4" stroke="#8b93a8" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+    '<circle cx="412" cy="208" r="10" fill="#f4f5f9" stroke="#8b93a8" stroke-width="2"/>' +
+    '<path d="M402 207 l-12 3 l12 4 z" fill="#ffb020"/><circle cx="409" cy="205" r="1.8" fill="#14213d"/>');
 })();
 
 const PGS = [];
